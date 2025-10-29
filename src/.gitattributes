@@ -1,0 +1,13 @@
+# normalize text files to LF in the repo
+* text=auto
+
+# explicitly treat common text files as text
+*.js text
+*.json text
+*.md text
+*.sh text
+
+# binaries
+*.png binary
+*.jpg binary
+*.ico binary
